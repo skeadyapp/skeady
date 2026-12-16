@@ -27,7 +27,6 @@ Summary rules:
 
 ```bash
 bun install
-git config core.hooksPath .githooks
 ```
 
-The `commit-msg` hook runs commitlint with `@commitlint/config-conventional`.
+Husky installs the `commit-msg` hook through the `prepare` script. The hook runs commitlint with `@commitlint/config-conventional` on every commit.
