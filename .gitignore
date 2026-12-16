@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Rust
+/target
+**/*.rs.bk
+
+# JS / TS
+node_modules/
+.turbo/
+dist/
+build/
+.expo/
+*.tsbuildinfo
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Local data
+*.db
+*.db-shm
+*.db-wal
+
+# Editors
+.idea/
+.vscode/*
+!.vscode/extensions.json

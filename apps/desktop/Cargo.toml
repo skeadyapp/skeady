@@ -1,0 +1,9 @@
+[package]
+name = "skeady-desktop"
+version.workspace = true
+edition.workspace = true
+publish = false
+
+[dependencies]
+gpui-kit = "~1.0.0"
+rust-i18n = "4.2"
